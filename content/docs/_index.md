@@ -10,7 +10,7 @@ aliases:
   - "/docs/guides/"
 toc: false
 seo:
-  title: "Documentación - Carlos Muñoz Torrijos"
+  title: ""
   description: "Guías, herramientas y configuraciones de referencia sobre sistemas, redes y homelab."
   canonical: ""
   noindex: false

@@ -1,7 +1,8 @@
 {{- /* Tarjeta de post reutilizable. Contexto: la página del post, o (dict "page" . "eager" true)
-     para la primera tarjeta visible (imagen LCP: sin lazy y con prioridad alta). */ -}}
-{{- $p := . }}{{ $eager := false -}}
-{{- if reflect.IsMap . }}{{ $p = .page }}{{ $eager = .eager }}{{ end -}}
+     para la primera tarjeta visible (imagen LCP: sin lazy y con prioridad alta).
+     "level" es el nivel del título (3 por defecto; 2 en el listado del blog, que va justo bajo el h1). */ -}}
+{{- $p := . }}{{ $eager := false }}{{ $lvl := 3 -}}
+{{- if reflect.IsMap . }}{{ $p = .page }}{{ $eager = .eager }}{{ with .level }}{{ $lvl = . }}{{ end }}{{ end -}}
 {{- with $p -}}
 {{- $cover := .Resources.GetMatch "{*cover*,*feature*,*thumbnail*}" -}}
 {{- if not $cover }}{{ $cover = resources.Get "images/default-cover.png" }}{{ end -}}
@@ -20,7 +21,7 @@
       <span>{{ .ReadingTime }} min</span>
       {{- if .Params.wip }}<span class="badge-wip">En proceso</span>{{ end }}
     </div>
-    <h3 class="post-card__title"><a class="stretched-link" href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    {{ printf "<h%d class=\"post-card__title\">" $lvl | safeHTML }}<a class="stretched-link" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ printf "</h%d>" $lvl | safeHTML }}
     <p class="post-card__summary">{{ .Params.summary | default .Summary | plainify | truncate 160 }}</p>
     {{- with .Params.tags }}
     <ul class="post-card__tags" aria-label="Etiquetas">

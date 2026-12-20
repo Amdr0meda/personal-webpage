@@ -21,7 +21,7 @@ labels:
   - "Uptime 30 días"
   - "Respuesta media"
 seo:
-  title: "Estado de servicios - Carlos Muñoz Torrijos"
+  title: ""
   description: "Disponibilidad y tiempos de respuesta de los servicios del homelab."
   canonical: ""
   noindex: false

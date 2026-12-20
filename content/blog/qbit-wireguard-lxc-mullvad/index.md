@@ -27,6 +27,8 @@ Usaremos la plantilla de Ubuntu 23.04, `ubuntu-23.04-standard_23.04-1_amd64.tar.
 
 ![Descarga de la plantilla de Ubuntu desde CT Templates](./1.png)
 
+> **Nota:** Ubuntu 23.04 ya no tiene soporte (terminó en enero de 2024). Hoy usaría **Ubuntu 24.04 LTS**; los pasos son los mismos.
+
 Después creamos un contenedor LXC con esa plantilla; en mi caso con 2 núcleos, 4 GB de RAM y 512 MB de swap. Desmarco la opción de contenedor **sin privilegios** para tener acceso completo de escritura (útil si después quieres compartir los ficheros por Samba).
 
 ![Asistente de creación del contenedor LXC en Proxmox](./2.png)

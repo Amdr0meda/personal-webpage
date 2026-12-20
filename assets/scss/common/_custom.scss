@@ -315,20 +315,14 @@ p, li { text-wrap: pretty; }
   margin: auto 0 0;
   padding-top: 0.4rem;
 
-  li, a {
+  li {
     font-family: var(--cmt-mono);
     font-size: 0.75rem;
     color: var(--cmt-muted);
-  }
-
-  li {
     border: 1px solid var(--cmt-border);
     border-radius: 999px;
     padding: 0.1rem 0.55rem;
   }
-
-  a { position: relative; z-index: 2; text-decoration: none; }
-  a:hover { color: var(--cmt-accent); }
 }
 
 .badge-wip {
@@ -390,47 +384,6 @@ p, li { text-wrap: pretty; }
 
 .tool-card__title { font-weight: 600; }
 .tool-card__desc { font-size: 0.875rem; color: var(--cmt-muted); }
-
-// ---------- Temas (tags) ----------
-.topic-list {
-  display: flex;
-  flex-wrap: nowrap;
-  gap: 0.5rem;
-  list-style: none;
-  padding: 0 2.5rem 0.25rem 0;
-  margin: 0 0 1rem;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
-  mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
-
-  &::-webkit-scrollbar { display: none; }
-
-  li { flex: 0 0 auto; }
-
-  a {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    font-family: var(--cmt-mono);
-    font-size: 0.85rem;
-    padding: 0.35rem 0.8rem;
-    border: 1px solid var(--cmt-border);
-    border-radius: 999px;
-    color: var(--cmt-ink);
-    text-decoration: none;
-
-    &:hover {
-      border-color: var(--cmt-accent);
-      color: var(--cmt-accent);
-    }
-
-    span {
-      font-size: 0.75rem;
-      color: var(--cmt-muted);
-    }
-  }
-}
 
 // ---------- Cabecera de listados ----------
 .page-head {
@@ -777,20 +730,6 @@ p, li { text-wrap: pretty; }
 // Deja hueco al botón "volver arriba"
 .footer__inner { padding-right: 4rem; }
 
-.tool-card--soon {
-  border-style: dashed;
-  background: transparent;
-  cursor: default;
-
-  .tool-card__icon {
-    background: var(--cmt-surface);
-    color: var(--cmt-muted);
-  }
-
-  .tool-card__title { color: var(--cmt-muted); }
-
-  &:hover { border-color: var(--cmt-border); }
-}
 
 // ---------- 404 ----------
 .nf {

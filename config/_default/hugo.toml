@@ -3,7 +3,7 @@ baseurl = "https://www.carlosmunoztorrijos.com/"
 canonifyURLs = false
 disableAliases = false # necesario para redirigir las URLs antiguas
 disableHugoGeneratorInject = true
-# disableKinds = ["taxonomy", "term"]
+disableKinds = ["taxonomy", "term"] # sin páginas /tags/ ni /categories/
 enableEmoji = true
 enableGitInfo = false
 timeZone = "Europe/Madrid"
@@ -26,22 +26,13 @@ copyright = "Carlos Muñoz Torrijos"
 
 [outputs]
   home = ["HTML", "RSS", "searchIndex"]
-  section = ["HTML", "RSS", "SITEMAP"]
+  section = ["HTML"] # un solo RSS (/index.xml) con las entradas del blog: layouts/index.rss.xml
 
 [outputFormats.searchIndex]
   mediaType = "application/json"
   baseName = "search-index"
   isPlainText = true
   notAlternative = true
-
-# Add output format for section sitemap.xml
-[outputFormats.SITEMAP]
-  mediaType = "application/xml"
-  baseName = "sitemap"
-  isHTML = false
-  isPlainText = true
-  noUgly = true
-  rel  = "sitemap"
 
 [sitemap]
   changefreq = "monthly"
@@ -53,9 +44,6 @@ copyright = "Carlos Muñoz Torrijos"
     dir = ":cacheDir/:project"
     maxAge = -1 # "30m"
 
-[taxonomies]
-  tag = "tags"
-
 [permalinks]
   blog = "/blog/:slug/"
   docs = "/docs/:slug/"
@@ -63,20 +51,6 @@ copyright = "Carlos Muñoz Torrijos"
 
 [minify.tdewolff.html]
   keepWhitespace = false
-
-[related]
-  threshold = 80
-  includeNewer = true
-  toLower = false
-    [[related.indices]]
-      name = "categories"
-      weight = 100
-    [[related.indices]]
-      name = "tags"
-      weight = 80
-    [[related.indices]]
-      name = "date"
-      weight = 10
 
 [imaging]
   anchor = "Center"

@@ -24,7 +24,7 @@ labels:
   - "Memoria"
   - "Uptime del nodo"
 seo:
-  title: "Estadísticas por nodo - Carlos Muñoz Torrijos"
+  title: ""
   description: "CPU, memoria, almacenamiento y uptime de cada nodo y contenedor de Proxmox."
   canonical: ""
   noindex: false

@@ -21,7 +21,7 @@ labels:
   - "En la red desde"
   - "Última conexión"
 seo:
-  title: "Nodo RIPE Atlas - Carlos Muñoz Torrijos"
+  title: ""
   description: "Mi sonda de RIPE Atlas: estado, uptime y lo que aporta a la red de medición."
   canonical: ""
   noindex: false

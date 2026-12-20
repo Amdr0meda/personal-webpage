@@ -1,7 +1,7 @@
 ---
 title: "Pruebas de red"
-description: "Comprobaciones de red por tipo: calidad de la línea, latencia, IPv6, DNS, fugas, BGP y seguridad web."
-summary: "Comprobaciones de red por tipo: calidad de la línea, latencia, IPv6, DNS, BGP y seguridad web."
+description: "Comprobaciones de red: calidad de la línea, latencia a la nube, IPv6, fugas de DNS y VPN, BGP y seguridad web."
+summary: "Pruebas de latencia, IPv6, DNS, fugas de VPN, BGP y seguridad web."
 slug: "pruebas-de-red"
 date: 2026-11-17
 lastmod: 2026-11-17
@@ -39,7 +39,7 @@ groups:
       - { name: "Security Headers", url: "https://securityheaders.com/", desc: "Cabeceras de seguridad HTTP (HSTS, CSP, X-Frame-Options…)." }
 seo:
   title: "Pruebas de red: latencia, DNS, IPv6, BGP y seguridad web"
-  description: "Comprobaciones de red por tipo: calidad de la línea, latencia, IPv6, DNS, fugas, BGP y seguridad web."
+  description: "Comprobaciones de red: calidad de la línea, latencia a la nube, IPv6, fugas de DNS y VPN, BGP y seguridad web."
   canonical: ""
   noindex: false
 ---

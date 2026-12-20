@@ -45,16 +45,4 @@
 </section>
 {{- end }}
 
-{{- with site.Taxonomies.tags }}
-<section class="home-section" aria-labelledby="topics-title">
-  <div class="home-section__head">
-    <h2 id="topics-title">Temas</h2>
-  </div>
-  <ul class="topic-list">
-    {{- range .ByCount }}
-    <li><a href="{{ .Page.RelPermalink }}">#{{ .Page.Title | lower }} <span>{{ .Count }}</span></a></li>
-    {{- end }}
-  </ul>
-</section>
-{{- end }}
 {{ end }}

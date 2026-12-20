@@ -23,7 +23,7 @@ labels:
   - "Subida ahora"
   - "Bajada ahora"
 seo:
-  title: "Estadísticas torrent - Carlos Muñoz Torrijos"
+  title: ""
   description: "Tráfico, ratio y actividad del cliente qBittorrent, siempre detrás de la VPN."
   canonical: ""
   noindex: false

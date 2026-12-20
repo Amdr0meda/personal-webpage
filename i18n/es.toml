@@ -1,0 +1,9 @@
+# Correcciones sobre las traducciones de Doks (node_modules/@thulite/doks-core/i18n/es.toml)
+[search_loading]
+other = "Cargando el índice de búsqueda…"
+
+[search_no_recent]
+other = "No hay búsquedas recientes"
+
+[search_no_results]
+other = "No hay resultados"

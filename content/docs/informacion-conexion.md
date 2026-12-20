@@ -1,6 +1,6 @@
 ---
 title: "Información de tu conexión"
-description: "Consulta tu IP pública, país, versión de HTTP y TLS, y si estás usando Cloudflare WARP."
+description: "Consulta tu IP pública, país, protocolo HTTP y TLS, WARP, zona horaria y señales de privacidad de tu navegador."
 summary: "Tu IP pública, país, protocolo, TLS, WARP y señales de privacidad, vistos desde Cloudflare y tu navegador."
 slug: "informacion-de-tu-conexion"
 aliases:
@@ -14,7 +14,7 @@ weight: 910
 toc: false
 seo:
   title: "Información de tu conexión: IP, país, TLS y WARP"
-  description: "Consulta tu IP pública, país, versión de HTTP y TLS, y si estás usando Cloudflare WARP."
+  description: "Consulta tu IP pública, país, protocolo HTTP y TLS, WARP, zona horaria y señales de privacidad de tu navegador."
   canonical: ""
   noindex: false
 ---

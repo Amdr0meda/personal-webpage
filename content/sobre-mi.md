@@ -47,7 +47,7 @@ formacion:
   - when: "2020 – 2021"
     title: "CFGM Sistemas Microinformáticos y Redes (SMR)"
 seo:
-  title: "Sobre mí - Carlos Muñoz Torrijos"
+  title: ""
   description: "Carlos Muñoz Torrijos, Coordinador Técnico IT: sistemas e infraestructura, redes y ciberseguridad. Experiencia, formación y homelab."
   canonical: ""
   noindex: false

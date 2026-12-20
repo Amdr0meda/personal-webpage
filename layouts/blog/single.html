@@ -33,14 +33,14 @@
 
   <footer class="post__foot">
     {{- with .Params.tags }}
-    <ul class="post-card__tags">
-      {{- range . }}<li><a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/">#{{ . }}</a></li>{{ end }}
+    <ul class="post-card__tags" aria-label="Etiquetas">
+      {{- range . }}<li>#{{ . }}</li>{{ end }}
     </ul>
     {{- end }}
     <p class="post__sign">Saludos, <strong>amdr0meda</strong> 👋</p>
     <nav class="post__nav" aria-label="Más publicaciones">
-      {{- with .PrevInSection }}<a class="post__nav-link" href="{{ .RelPermalink }}"><span>← Siguiente</span>{{ .Title }}</a>{{ else }}<span></span>{{ end }}
-      {{- with .NextInSection }}<a class="post__nav-link post__nav-link--next" href="{{ .RelPermalink }}"><span>Anterior →</span>{{ .Title }}</a>{{ end }}
+      {{- with .PrevInSection }}<a class="post__nav-link" href="{{ .RelPermalink }}"><span>Anterior</span>{{ .Title }}</a>{{ else }}<span></span>{{ end }}
+      {{- with .NextInSection }}<a class="post__nav-link post__nav-link--next" href="{{ .RelPermalink }}"><span>Siguiente</span>{{ .Title }}</a>{{ end }}
     </nav>
   </footer>
 </article>
